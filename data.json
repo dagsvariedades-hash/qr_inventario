@@ -1,0 +1,32 @@
+{
+  "TECN-001": {
+    "equipment_serial": "TECN-001",
+    "equipment_name": "Computador Portátil HP ProBook",
+    "exists_check": "SI",
+    "area": "Secretaría de Planeación",
+    "responsible_name": "Juan Pérez",
+    "acquisition_type": "Compra Directa",
+    "acquisition_date": "15/01/2024",
+    "status": "Bueno",
+    "last_maintenance": "10/04/2026",
+    "description": "Portátil corporativo asignado para la formulación de proyectos municipales.",
+    "accessories": "Cargador original, mouse inalámbrico, maletín negro.",
+    "notes": "Equipo en óptimas condiciones. Próximo mantenimiento preventivo en octubre.",
+    "image_path": "evidencia1.jpg"
+  },
+  "MAQ-002": {
+    "equipment_serial": "MAQ-002",
+    "equipment_name": "Guadañadora Stihl FS 450",
+    "exists_check": "SI",
+    "area": "Servicios Públicos",
+    "responsible_name": "Carlos Gómez",
+    "acquisition_type": "Convenio",
+    "acquisition_date": "20/03/2023",
+    "status": "Malo / Fuera de Uso",
+    "last_maintenance": "02/02/2025",
+    "description": "Maquinaria para el mantenimiento de zonas verdes del municipio.",
+    "accessories": "Arnés de carga, cuchilla de tres puntas.",
+    "notes": "Requiere cambio de pistón y camisas de motor urgente.",
+    "image_path": "evidencia2.jpg"
+  }
+}
